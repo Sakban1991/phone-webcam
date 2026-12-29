@@ -1,0 +1,12 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+smoke_test.log
+smoke2.log
+
+# Self-signed certs (private key - never commit)
+certs/
+
+# IDE
+.vscode/
